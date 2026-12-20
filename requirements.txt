@@ -1,0 +1,8 @@
+discord.py>=2.3
+aiosqlite
+aiohttp
+python-dotenv
+python-dateutil
+yt-dlp
+PyNaCl
+colorama
